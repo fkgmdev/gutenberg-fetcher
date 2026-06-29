@@ -1,0 +1,56 @@
+# books.txt - Format: language,book_id,book_name
+# Lines starting with # are ignored
+# 
+# Example:
+# english,2600,war_and_peace
+# french,13951,trois_mousquetaires
+
+# ENGLISH
+english,2701,moby_dick
+english,1342,pride_prejudice
+english,1400,great_expectations
+english,1260,jane_eyre
+english,76,huckleberry_finn
+english,74,tom_sawyer
+english,215,call_of_the_wild
+english,84,frankenstein
+english,345,dracula
+english,25344,scarlet_letter
+english,219,heart_of_darkness
+english,174,dorian_gray
+english,768,wuthering_heights
+english,98,two_cities
+english,521,robinson_crusoe
+
+# FRENCH
+french,49168,essaisv2
+french,14155,madame_bovary
+french,798,le_rouge
+french,13951,trois_mousquetaires
+french,70891,notre_dame
+french,17989,monte_cristo
+french,5097,twenty_leagues
+french,2650,swann
+french,4650,candide
+french,14287,mysterieuse
+french,2419,camelias
+french,52006,liaisons
+french,5711,germinal
+french,62215,fantome
+french,48529,essaisv1
+
+
+# ITALIAN
+# italian,18843,promessi_sposi
+# italian,8800,divina_commedia
+# italian,17792,decamerone
+
+# SPANISH
+# spanish,2000,don_quijote
+# spanish,48787,regenta
+# spanish,47780,fortunata_jacinta
+
+# GERMAN
+# german,2229,faust
+# german,2407,werther
+# german,26697,krieg_frieden
